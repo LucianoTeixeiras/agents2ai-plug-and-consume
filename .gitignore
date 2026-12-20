@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Ambientes virtuais (uv)
+.venv/
+venv/
+
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+.dlt/secrets.toml
+
+# Dados locais
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# dlt
+.dlt/pipelines/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
